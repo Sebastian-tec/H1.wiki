@@ -1,6 +1,6 @@
 # Hovedforløb 1 16/1-2023
 
-## Fag
+### Fag
 - [Grundlæggende programmering](https://google.com)
 - [Studieteknik](https://google.com)
 - [Database programmering](https://google.com)
