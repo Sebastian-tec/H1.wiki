@@ -1,4 +1,5 @@
-# Hovedforløb 1 16/1-2023
+# Hovedforløb 1
+## 16/1-2023 - 31/3-2023
 
 ### Fag
 - [Grundlæggende programmering](https://github.com/Sebastian-tec/H1/wiki/Grundlæggende-programmering)
