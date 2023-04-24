@@ -63,4 +63,11 @@ JOIN Maskine ON Booking.BrugerId = Maskine.id;
 CREATE VIEW gmails AS
 SELECT * FROM Bruger WHERE Mail LIKE '%@gmail.com';
 ```
-
+```sql
+CREATE TABLE Booking(
+id INT IDENTITY(1,1) PRIMARY KEY,
+Dato DATETIME,
+BrugerId INT FOREIGN KEY REFERENCES Bruger(id),
+MaskineId INT FOREIGN KEY REFERENCES Maskine(id)
+);
+```
