@@ -1,10 +1,10 @@
 # Hovedforløb 1 16/1-2023
 
 ### Fag
-- [Grundlæggende programmering](https://google.com)
-- [Studieteknik](https://google.com)
-- [Database programmering](https://google.com)
-- [Clientside programmering](https://google.com)
-- [Objektorienteret programmering](https://google.com)
-- [Netværk](https://google.com)
-- [Computerteknologi](https://google.com)
+- [Grundlæggende programmering](https://github.com/Sebastian-tec/H1/wiki/Grundlæggende-programmering)
+- [Studieteknik](https://github.com/Sebastian-tec/H1/wiki/Studieteknik)
+- [Database programmering](https://github.com/Sebastian-tec/H1/wiki/Database-programmering)
+- [Clientside programmering](https://github.com/Sebastian-tec/H1/wiki/Clientside-programmering)
+- [Objektorienteret programmering](https://github.com/Sebastian-tec/H1/wiki/Objektorienteret-programmering)
+- [Netværk](https://github.com/Sebastian-tec/H1/wiki/Netværk)
+- [Computerteknologi](https://github.com/Sebastian-tec/H1/wiki/Computerteknologi)
