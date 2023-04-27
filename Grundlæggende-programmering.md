@@ -52,7 +52,7 @@ do
 - 7 Eleven kan erklære og bruge variable samt konstanter.  
 Variabler er normalt opbygget med følgende rækkefølge: `datatype navn = værdi`, men variabler kan også blive udefineret. Man kan derudover tilføje access methods eller keywords. Et af disse eksempler kunne være `const` som fastsætter værdien til variablen når programmet køres. 
 ```cs
-const double saldo = 0.00
+const double saldo = 0.00;
 ```
 - 8 Eleven kan redegøre for brugen af kodekommentar.  
 - 9 Eleven kan versionsstyre sit arbejde.  
