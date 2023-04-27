@@ -2,9 +2,31 @@
 
 ### Målepinde
 - 1 Eleven kan anvende et programmeringssprog til at udarbejde mindre konsolprogrammer, herunder fejlfinde og teste dem.  
-- 2 Eleven kan vælge en hensigtsmæssig datatype til en opgave.  
+- 2 Eleven kan vælge en hensigtsmæssig datatype til en opgave.
+Datatypen er altafgørende for hvor vidt den givne data bliver gemt ordentligt, datatyperne kan som eksempel indeholde tal eller tegn, så for at være sikker på at den specifikke type af data der skal indsættes i en variabel også kan 
+```cs
+int age = 20;
+string name = "Sebastian";
+bool isAdult = true;
+```
 - 3 Eleven kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.  
+Arrays er et perfekt redskab til at at gemme statiske tal/numre i. Måden et array defineres er ved at tilføje `[]` efter datatypen. Fordelen ved et array er, at den kan indeholde flere (men af samme datatype) værdier, så hvis man som eksempel skulle printe en tilfældig besked, ville men kunne have en variabel med alle værdier, i stedet for mange separate variabler. 
+```cs
+            int[] arr = { 1, 2, 3, 4, 5, 6, 7, 8 };
+            Console.WriteLine($"First: {arr[0]}\nLast: {arr[arr.Length - 1]}"); // Output: 1 8
+```
+Multidimensionelle arrays er arrays der indeholder arrays. Jo flere arrays man har inde i sit "hoved" array, jo flere kommaer skal tilføjes i de 2 første brackets.
+```cs
+             int[,] arrTest = 
+                { 
+                    { 1, 2, 3, 4 }, 
+                    { 1, 3, 9, 7 }
+                };
+
+            Console.WriteLine(arrTest[1,2]); // Output: 9
+```
 - 4 Eleven kan erklære og anvende simple metoder.
+Metoder kommer til at gøre en verden til forskel når man lære at gøre brug af dem, såvel som at anvende dem korrekt. En metode består af et par grundlæggende komponenter: Access modifier, returntype, name og parameters. Access modifiers specificere hvor metoden kan tilgås fra, ved default er de `private`. Returntype returnere den datatype som er specificeret, medmindre det er en `void`, så returnere den ikke noget. Hvis man vælger at bruge en datatype i sin returntype, skal ens metode ende ud i `return x`. Navnet på metoden er der som sådan ikke så meget ved, det er dog anbefalet at den får et passende navn, og følger den case styling guide i det pågældende sprog. 
 - 5 Eleven kan diagrammere sit arbejde.  
 - 6 Eleven kan benytte forskellige kontrolstrukturer.  
 - 7 Eleven kan erklære og bruge variable samt konstanter.
