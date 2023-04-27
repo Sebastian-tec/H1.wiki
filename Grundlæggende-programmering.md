@@ -64,5 +64,8 @@ string const name = "Sebastian";
 - 9 Eleven kan versionsstyre sit arbejde.  
 Versionsstyring burde være- og er blevet normaliseret blandt udviklere, da det er med til at redde projekter som ellers var ved at ryge i vasken. Et eksempel kunne være at man ved et tilfælde har fået lavet en fejl i noget der allerede virker i troen om at alt var fint, så derfor pusher det til Github. Når det åbnes igen virker det ikke og man prøver at debug sig gennem hver linje, men i stedet skal man enten gå et commit tilbage, eller stille den nuværende og sidste commit op mod hinanden.
 - 10 Eleven kan benytte et debugging-værktøj.  
+I visual studio er der breakpoints som hjælper med at gå gennem linje fra linje, imens man kan se værdier fra variabler i bottom-toolbaren.
+![image](https://user-images.githubusercontent.com/111432890/234851119-9e946a89-810f-44cc-b2cd-3f009719f663.png)
+
 - 11 Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.  
 - 12 Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
