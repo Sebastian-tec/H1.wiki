@@ -9,3 +9,5 @@
 - [Objektorienteret programmering](https://github.com/Sebastian-tec/H1/wiki/Objektorienteret-programmering)
 - [Netværk](https://github.com/Sebastian-tec/H1/wiki/Netværk)
 - [Computerteknologi](https://github.com/Sebastian-tec/H1/wiki/Computerteknologi)
+
+&copy;
