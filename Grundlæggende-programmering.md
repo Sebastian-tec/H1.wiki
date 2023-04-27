@@ -68,4 +68,5 @@ I visual studio er der breakpoints som hjælper med at gå gennem linje fra linj
 ![image](https://user-images.githubusercontent.com/111432890/234851119-9e946a89-810f-44cc-b2cd-3f009719f663.png)
 
 - 11 Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.  
+Alle datatype har sine unikke egenskaber, for eksempel er en `int` et heltal, altså der kan ikke være decimaler. i double/float kan der være decimaler og en string er flere characters samlet et sted, men det kunne også deles op i `char` som kun er et tegn. En boolean værdi er 0/1 som hver især er en bit værdi som enten vil visualisere falsk/sandt.
 - 12 Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
