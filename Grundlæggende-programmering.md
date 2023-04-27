@@ -1,14 +1,17 @@
 # Grundlæggende programmering
 
-### Målepinde
+### Målpinde
 - 1 Eleven kan anvende et programmeringssprog til at udarbejde mindre konsolprogrammer, herunder fejlfinde og teste dem.  
 - 2 Eleven kan vælge en hensigtsmæssig datatype til en opgave.  
 Datatypen er altafgørende for hvor vidt den givne data bliver gemt ordentligt, datatyperne kan som eksempel indeholde tal eller tegn, så for at være sikker på at den specifikke type af data der skal indsættes i en variabel også kan 
 ```cs
-int age = 20;
-string name = "Sebastian";
-bool isAdult = true;
-double dec = 3 / 10;
+int result =  10 / 3; // result = 3
+double dec = 10 / 3; // result = 3.3333
+
+internal int divider(int a, int b)
+{
+  return a / b;
+}
 ```
 - 3 Eleven kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.  
 Arrays er et perfekt redskab til at at gemme statiske tal/numre i. Måden et array defineres er ved at tilføje `[]` efter datatypen. Fordelen ved et array er, at den kan indeholde flere (men af samme datatype) værdier, så hvis man som eksempel skulle printe en tilfældig besked, ville men kunne have en variabel med alle værdier, i stedet for mange separate variabler. 
