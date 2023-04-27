@@ -56,7 +56,11 @@ Variabler er normalt opbygget med følgende rækkefølge: `datatype navn = værd
 const double saldo = 0.00;
 ```
 - 8 Eleven kan redegøre for brugen af kodekommentar.  
-Kodekommentarer er et utrolig godt og næsten afgørende i et projekt. Hvis man arbejder sammen med en anden, ligegyldigt om man sidder med 2 meters mellemrum eller flere lande, er det en nødvendighed for at være sikker på, at den anden person har en chance for også at forstå hvad der er blevet lavet. 
+Kodekommentarer er et utrolig godt og næsten afgørende i et projekt. Hvis man arbejder sammen med en anden, ligegyldigt om man sidder med 2 meters mellemrum eller flere lande, er det en nødvendighed for at være sikker på, at den anden person har en chance for også at forstå hvad der er blevet lavet. Derudover kan det også hjælpe en selv, hvis man vender tilbage til et gammelt projekt. Kodekommentarer øger minimalt også debugging, da man generelt skriver hvad den nuværende metode eller linje skal gøre, så hvis det ikke stemmer overens med koden er det relativt iøjnefaldende. Man skal passe på ikke at skrive unødvendige lange kommentar.
+```cs
+// This line defines a const variable with my name, since i won't change name in the near future.
+string const name = "Sebastian";
+```
 - 9 Eleven kan versionsstyre sit arbejde.  
 - 10 Eleven kan benytte et debugging-værktøj.  
 - 11 Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.  
