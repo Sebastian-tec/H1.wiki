@@ -8,7 +8,7 @@ Datatypen er altafgørende for hvor vidt den givne data bliver gemt ordentligt, 
 int age = 20;
 string name = "Sebastian";
 bool isAdult = true;
-
+double dec = 3 / 10;
 ```
 - 3 Eleven kan oprette og gøre brug af både enkelt- og multidimensionelle arrays.  
 Arrays er et perfekt redskab til at at gemme statiske tal/numre i. Måden et array defineres er ved at tilføje `[]` efter datatypen. Fordelen ved et array er, at den kan indeholde flere (men af samme datatype) værdier, så hvis man som eksempel skulle printe en tilfældig besked, ville men kunne have en variabel med alle værdier, i stedet for mange separate variabler. 
