@@ -2,7 +2,7 @@
 
 ### Målepinde
 - 1 Eleven kan anvende et programmeringssprog til at udarbejde mindre konsolprogrammer, herunder fejlfinde og teste dem.  
-- 2 Eleven kan vælge en hensigtsmæssig datatype til en opgave.
+- 2 Eleven kan vælge en hensigtsmæssig datatype til en opgave.  
 Datatypen er altafgørende for hvor vidt den givne data bliver gemt ordentligt, datatyperne kan som eksempel indeholde tal eller tegn, så for at være sikker på at den specifikke type af data der skal indsættes i en variabel også kan 
 ```cs
 int age = 20;
