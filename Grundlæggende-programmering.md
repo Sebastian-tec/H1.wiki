@@ -28,15 +28,15 @@ Console.WriteLine(arrTest[1,2]); // Output: 9
 - 4 Eleven kan erklære og anvende simple metoder.  
 Metoder kommer til at gøre en verden til forskel når man lære at gøre brug af dem, såvel som at anvende dem korrekt. En metode består af et par grundlæggende komponenter: Access modifier, returntype, name og parameters. Access modifiers specificere hvor metoden kan tilgås fra, ved default er de `private`. Returntype returnere den datatype som er specificeret, medmindre det er en `void`, så returnere den ikke noget. Hvis man vælger at bruge en datatype i sin returntype, skal ens metode ende ud i `return x`. Navnet på metoden er der som sådan ikke så meget ved, det er dog anbefalet at den får et passende navn, og følger den case styling guide i det pågældende sprog. Parametre er det udegående data som kommer ind og kan bruges i metoden, såsom at kontrollere om et navn indeholder whitespace.
 ```cs
-        private bool IsValidName(string name)
-        {
-            if (name.Any(char.IsWhiteSpace))
-            {
-                return false;
-            }
+private bool IsValidName(string name)
+{
+    if (name.Any(char.IsWhiteSpace))
+    {
+        return false;
+    
+    return true;
+}
 
-            return true;
-        }
 ```
 - 5 Eleven kan diagrammere sit arbejde.  
 - 6 Eleven kan benytte forskellige kontrolstrukturer.  
