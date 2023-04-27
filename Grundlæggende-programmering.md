@@ -55,6 +55,7 @@ Variabler er normalt opbygget med følgende rækkefølge: `datatype navn = værd
 const double saldo = 0.00;
 ```
 - 8 Eleven kan redegøre for brugen af kodekommentar.  
+Kodekommentarer er et utrolig godt og næsten afgørende i et projekt. Hvis man arbejder sammen med en anden, ligegyldigt om man sidder med 2 meters mellemrum eller flere lande, er det en nødvendighed for at være sikker på, at den anden person har en chance for også at forstå hvad der er blevet lavet. 
 - 9 Eleven kan versionsstyre sit arbejde.  
 - 10 Eleven kan benytte et debugging-værktøj.  
 - 11 Eleven kan vælge hensigtsmæssige datatyper til variable og metoder.  
