@@ -2,6 +2,7 @@
 
 ### Målpinde
 - 1 Eleven kan anvende et programmeringssprog til at udarbejde mindre konsolprogrammer, herunder fejlfinde og teste dem.  
+C# er et sprog jeg kan anvende til at udarbejde konsolprogrammer, hvor at visual studio som understøtter sproget har nogle hjælpsomme debug funktioner som nemt kan gøres brug af, såfremt løsningen ikke selv kommer.
 - 2 Eleven kan vælge en hensigtsmæssig datatype til en opgave.  
 Datatypen er altafgørende for hvor vidt den givne data bliver gemt ordentligt, datatyperne kan som eksempel indeholde tal eller tegn, så for at være sikker på at den specifikke type af data der skal indsættes i en variabel også kan 
 ```cs
@@ -40,9 +41,9 @@ private bool IsValidName(string name)
     
     return true;
 }
-
 ```
 - 5 Eleven kan diagrammere sit arbejde.  
+Diagrammer såsom mockup, wireframe 
 - 6 Eleven kan benytte forskellige kontrolstrukturer.  
 Kontrolstrukturer er et vigtigt punkt for sikkerheds- eller fejloptimering. Dette kan for eksempel være, at man gør brug af et while loop indtil man er helt sikker på at dataen var som forventet. En anden type kan være if statements eller do while. Her kontrolleres at den alder de skriver ind er en integer, da en alder ikke kan være et bogstav.
 ```cs
