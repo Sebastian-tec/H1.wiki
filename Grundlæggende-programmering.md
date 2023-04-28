@@ -43,14 +43,14 @@ private bool IsValidName(string name)
 }
 ```
 - 5 Eleven kan diagrammere sit arbejde.  
-Diagrammer såsom mockup, wireframe 
+Diagrammer såsom mockup, wireframe eller klassediagram har hvert sit formål. Et mockup bruges til at vise hele processen, 
 - 6 Eleven kan benytte forskellige kontrolstrukturer.  
 Kontrolstrukturer er et vigtigt punkt for sikkerheds- eller fejloptimering. Dette kan for eksempel være, at man gør brug af et while loop indtil man er helt sikker på at dataen var som forventet. En anden type kan være if statements eller do while. Her kontrolleres at den alder de skriver ind er en integer, da en alder ikke kan være et bogstav.
 ```cs
 int age = 0;
 do
 {
-    Console.WriteLine("Write your age");
+    Console.Write("Write your age: ");
 } while (!int.TryParse(Console.ReadLine(), out age));
 ```
 
