@@ -43,7 +43,9 @@ private bool IsValidName(string name)
 }
 ```
 - 5 Eleven kan diagrammere sit arbejde.  
-Diagrammer såsom mockup, wireframe eller klassediagram har hvert sit formål. Et mockup bruges til at vise hele processen, 
+Diagrammer såsom mockup, wireframe eller klassediagram har hvert sit formål. Et wireframe bruges lidt mere som et eksempel på UI, hvordan ser det ud hvis man trykker her eller gør sådan her. Et mockup viser processen af selve koden, hvad sker der hvis man trykker ja eller navnet ikke bliver godkendt i verifikationsprocessen. 
+![image](https://user-images.githubusercontent.com/111432890/235080563-8454fcd9-4542-4cc4-9059-aea9681c420b.png)
+
 - 6 Eleven kan benytte forskellige kontrolstrukturer.  
 Kontrolstrukturer er et vigtigt punkt for sikkerheds- eller fejloptimering. Dette kan for eksempel være, at man gør brug af et while loop indtil man er helt sikker på at dataen var som forventet. En anden type kan være if statements eller do while. Her kontrolleres at den alder de skriver ind er en integer, da en alder ikke kan være et bogstav.
 ```cs
