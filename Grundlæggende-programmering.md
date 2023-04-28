@@ -91,15 +91,14 @@ internal class Methods
     }
 }
 
-    internal class Program
+internal class Program
+{
+    static void Main(string[] args)
     {
-        static void Main(string[] args)
-        {
-            Methods methods = new Methods();
-            methods.Name = "World";
-            Console.WriteLine(methods.GreetName()); // output: Hello World!
-
-        }
+        Methods methods = new Methods();
+        methods.Name = "World";
+        Console.WriteLine(methods.GreetName()); // output: Hello World!
     }
+}
 ```
 
