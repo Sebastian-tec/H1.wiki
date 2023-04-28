@@ -79,3 +79,27 @@ public string NameToLower(string name)
 }
 ```
 - 12 Eleven kan erklære og oprette metoder i et objekt med og uden returværdi og parametre, samt gøre brug af disse.
+Metoder i et objekt kan simplificere og strukture et projekt. I takt med at klasser bliver oprettet og objekter instantieret, er data og information noget som gerne skal kunne tilgås eller ændres alt afhængig af funktionaliteten. For ikke at have alle metoder i en fil da det hurtigt vil ende ud i mange linjer, bliver alt separeret ud til hver sin klasse. Det vil både gøre strukturen af projektet bedre, men lige så vel mere overskuelig for skribenten selv og dem der nu ellers skulle have sin del af projektet.
+```cs
+internal class Methods
+{
+    public int Name { get; set; }
+
+    public string GreetName()
+    {
+        return $"Hello {Name}!";
+    }
+}
+
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Methods methods = new Methods();
+            methods.Name = "World";
+            Console.WriteLine(methods.GreetName()); // output: Hello World!
+
+        }
+    }
+```
+
