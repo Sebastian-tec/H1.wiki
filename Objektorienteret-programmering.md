@@ -7,7 +7,8 @@ På billedet kan det ses, at jeg både har flere filer i mit projekt, gør brug 
 Jeg kender både til syntaks, styling guide og lettere avanceret brug af C#
 ![image](https://user-images.githubusercontent.com/111432890/235863145-259008dc-3406-49bd-9e0d-1d673a25e013.png)
 
-- Eleven kan definere og designe egne klasser
+- Eleven kan definere og designe egne klasser  
+Her er et eksempel på en `User` klasse, som har 4 fields og 2 forskellige constructors.
 ```cs
 public class User
 {
