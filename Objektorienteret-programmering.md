@@ -81,5 +81,32 @@ public override string ToString()
 Repo eksempel: https://github.com/Sebastian-tec/Galactica
 Billede eksempel: [![image](https://user-images.githubusercontent.com/111432890/235869957-2a7a7631-732e-41b2-9fe4-b51388d95704.png)](https://github.com/sebastian-tec/Library)
 
+- Eleven kan implementere abstrakte klasser og metoder.  
+Abstrakte klasser kan bruges til inheritance, men ikke instantieres.
+```cs
+public abstract class test
+{
+    public virtual void Greeting()
+    {
+        Console.WriteLine("Greetings!");
+    }
+}
+internal class test2 : test
+{
+    public override void Greeting()
+    {
+        Console.WriteLine("Greetings from test2!");
+    }
+}
+internal class test3 : test2
+{
+    public override void Greeting()
+    {
+        Console.WriteLine("Greetings from test3!");
+    }
+}
+
+```
+
 - Eleven kan skelne mellem override og overload af metoder.  
 Override overskrider funktionens kode og parameter, hvorimod overload tilføjer flere funktioner, såsom at sige objekt + objekt = nyt objekt.
