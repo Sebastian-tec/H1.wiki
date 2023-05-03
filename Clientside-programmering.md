@@ -30,10 +30,47 @@ Her er et eksempel på en liste, link og billede.
     <img src="profile_picture.jpg" alt="caption" width="100%" height="100vh">
 ```
 - Lærlingen kan anvende HTML formularer.  
-
+Her er et basisk eksempel på, hvordan et text input form kan skrives, typen kan ændres og returnere forskellige værdier baseret på "type".
+```html
+<form>
+  <label for="fname">First name:</label><br>
+  <input type="text" id="fname" name="fname" value="John"><br>
+  <label for="lname">Last name:</label><br>
+  <input type="text" id="lname" name="lname" value="Doe">
+</form>
+```
 - Lærlingen kan anvende CSS selectors.  
+Man bruger #<id> til id, .<class> til class, * for alle, selector attribute for at vælge en specifik type indenfor den given selector.
+```css
+#yt {
+    color: black;
+}
 
+.box {
+    border-color: blue;
+}
+
+* {
+    user-select: none;
+}
+
+* code {
+    user-select: all;
+}
+```
 - Lærlingen kan anvende CSS styling til tekst, links, list og tables m.m.  
+Her er et eksempel på ændring af tekst, link og list ved brug af css.
+```css
+* {
+    color: wheat;
+    font-family: 'Courier New', Courier, monospace;
+    list-style-type: none;
+}
+
+* a {
+    color: blue;
+}
+```
 
 - Lærlingen kan anvende Box modellen.  
 Google chrome har et debug tool, som viser box modellen med størrelser.
