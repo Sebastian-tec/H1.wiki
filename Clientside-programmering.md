@@ -77,3 +77,4 @@ Google chrome har et debug tool, som viser box modellen med størrelser.
 ![image](https://user-images.githubusercontent.com/111432890/235896867-0ae21837-5502-432b-b46d-695b9e354767.png)
 
 - Lærlingen kan udvikle responsive websider, evt. ved hjælp af et CSS/JavaScript framework.  
+Jeg har personligt kun brugt bootstrap og fontawesome, men tailwind css skulle også være godt. Vælger man at gå dybere ind i det, kan man bruge et framework som react.
