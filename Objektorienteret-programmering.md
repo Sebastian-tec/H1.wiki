@@ -30,3 +30,14 @@ public class User
     }
 }
 ```
+- Eleven kan erklære og instantiere objekter.  
+I dette eksempel vises der, hvordan den ovenstående klasse bliver instantieret i Program klassen med begge constructors.
+```cs
+internal class Program
+{
+    private static void Main(string[] args)
+    {
+        User user = new();
+        User user = new(1, "Sebastian", 20, "mail@gmail.com");
+    }
+}
