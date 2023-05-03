@@ -9,7 +9,7 @@ Jeg kender både til syntaks, styling guide og lettere avanceret brug af C#
 
 - Eleven kan definere og designe egne klasser
 ```cs
-public abstract class User
+public class User
 {
     public int Id { get; set; }
     public string Name { get; set; }
