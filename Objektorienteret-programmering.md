@@ -57,3 +57,25 @@ catch (Exception ex)
     throw;
 }
 ```
+- Eleven kan redegøre for OOP konceptetet såsom indkapsling, polymorfi og arv.  
+Encapsulation kan både bruges til kode-optimering og sikkerhed. Et eksempel kunne være, at en klasse nedarver fra en anden, men får 2 fields med som ikke skal bruges, så kan man ændre access modifieren. Et eksempel på polymorfi kunne være som at override den normale ToString som kommer med når man laver en klasse.
+```cs
+public override string ToString()
+{
+    return $"[{Id}] Name: {Name} | Age: {Age} | Mail: {Mail}";
+}
+```
+Arv kan gøres brug af ved nedarvning i en klasse og derved "inherit" fields mm.
+```cs
+public class Admin : User
+{
+    int Immunity { get; set; }
+}
+
+public override string ToString()
+{
+    return $"[{Id}] Name: {Name} | Age: {Age} | Mail: {Mail}";
+} 
+```
+- Eleven kan udarbejde en applikation som gør brug af OOP konceptet.
+[![image](https://user-images.githubusercontent.com/111432890/235869957-2a7a7631-732e-41b2-9fe4-b51388d95704.png)](github.com/sebastian-tec/Library)
