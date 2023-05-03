@@ -41,3 +41,19 @@ internal class Program
         User user = new(1, "Sebastian", 20, "mail@gmail.com");
     }
 }
+```
+- Eleven kan redgøre for typer af collections og kan udpege hensigtsmæssigt i forhold til et behov.  
+Der findes arrays som er en static size, de er gode hvis man ikke skal tilføje eller fjerne til det under runtime. List<type> er dynamic size og kan derfor blive modificeret i "runtime", som gør det nemmere at opdatere noget visuelt også. List har en masse funktioner til at modificere sin liste som gør den nemmere at arbejde med end et standard array. Dictionary er ligesom en List, men med en keyvalue også.
+-  Eleven kan håndtere "exception handling"  
+Her fremvises der et eksempel på at åbne en sql connection og have en catch som udskriver fejlen og lukker programmet.
+```cs
+try
+{
+    sql.Open();
+} 
+catch (Exception ex)
+{
+    Console.WriteLine($"Error: {ex}");
+    throw;
+}
+```
