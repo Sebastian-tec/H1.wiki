@@ -77,6 +77,6 @@ public override string ToString()
     return $"[{Id}] Name: {Name} | Age: {Age} | Mail: {Mail}";
 } 
 ```
-- Eleven kan udarbejde en applikation som gør brug af OOP konceptet.
+- Eleven kan udarbejde en applikation som gør brug af OOP konceptet.  
 Repo eksempel: https://github.com/Sebastian-tec/Galactica
 Billede eksempel: [![image](https://user-images.githubusercontent.com/111432890/235869957-2a7a7631-732e-41b2-9fe4-b51388d95704.png)](https://github.com/sebastian-tec/Library)
